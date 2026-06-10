@@ -1,0 +1,1 @@
+# lab6-e2e-screenshot-tests
